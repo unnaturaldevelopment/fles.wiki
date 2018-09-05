@@ -1,0 +1,20 @@
+### Group Description
+The settings in this group are designed to improve an aspect of profile pages.
+
+#### Current Features
+* ##### Redirect click on avatar to full image in gallery
+This feature changes the link of an avatar in a user's profile so that when the image is clicked, the user is redirected to the full image, instead of the user's gallery.
+###### Screenshot
+![fles-redirect_to_full_avatar](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-redirect_to_full_avatar.gif)
+* ##### Enable clickable links for friends/followers/following categories
+This feature adds clickable links for each friend/follower/following category on a main profile page making it easy to visit each respective list.
+###### Screenshot
+![fles-clickable-friend-links](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-clickable-friend-links.png)
+* ##### Highlight Common Kinks
+This feature highlights common kinks in *FetLife Red* when visiting a profile page.
+###### Screenshot
+![fles-highlight_common_kinks](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_common_kinks.png)
+* ##### Show Mutual Followers
+This feature builds a separate list underneath the friends/followers/following categories labeled **Mutual Followers** indicating which followers you are also following. The reason I developed this feature is to indicate who would be interested in becoming friends based on our mutual interest in one another.
+###### Screenshot
+![fles-highlight_mutual_followers](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_mutual_followers.png)
