@@ -12,9 +12,15 @@ This feature adds clickable links for each friend/follower/following category on
 ![fles-clickable-friend-links](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-clickable-friend-links.png)
 * ##### Highlight Common Kinks
 This feature highlights common kinks in *FetLife Red* when visiting a profile page.
+###### To use 
+1. With the feature enabled, visit your own profile page to load the data into the processor.
+2. Once the data is processed, if you visit another user's profile page, any common kinks will be highlighted.
 ###### Screenshot
 ![fles-highlight_common_kinks](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_common_kinks.png)
 * ##### Show Mutual Followers
 This feature builds a separate list underneath the friends/followers/following categories labeled **Mutual Followers** indicating which followers you are also following. The reason I developed this feature is to indicate who would be interested in becoming friends based on our mutual interest in one another.
+###### To use 
+1. With the feature enabled, visit your own profile page to load the data into the processor.
+2. Once the data is processed, if you reload your profile page, the new category will appear.
 ###### Screenshot
 ![fles-highlight_mutual_followers](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_mutual_followers.png)
