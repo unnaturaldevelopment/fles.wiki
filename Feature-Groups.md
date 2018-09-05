@@ -2,6 +2,6 @@ Within FLES, the features that can be enabled in the user interface are separate
 
 The current list of feature groups are the following:
 * [Localization](https://github.com/unnaturaldevelopment/fles/wiki/Localization)
-* Profiles
-* Groups
+* [Profile](https://github.com/unnaturaldevelopment/fles/wiki/Profile)
+* [Group](https://github.com/unnaturaldevelopment/fles/wiki/Group)
 * Messaging
