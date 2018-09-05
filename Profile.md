@@ -4,10 +4,16 @@ The settings in this group are designed to improve an aspect of profile pages.
 #### Current Features
 * ##### Redirect click on avatar to full image in gallery
 This feature changes the link of an avatar in a user's profile so that when the image is clicked, the user is redirected to the full image, instead of the user's gallery.
+###### To use
+1. Enable the feature, and then visit a profile page (or reload the one that you are currently viewing)
+2. Click on the user's avatar
 ###### Screenshot
 ![fles-redirect_to_full_avatar](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-redirect_to_full_avatar.gif)
 * ##### Enable clickable links for friends/followers/following categories
 This feature adds clickable links for each friend/follower/following category on a main profile page making it easy to visit each respective list.
+###### To use
+1. Enable the feature, and then visit a profile page (or reload the one that you are currently viewing)
+2. The links will be automatically generated.
 ###### Screenshot
 ![fles-clickable-friend-links](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-clickable-friend-links.png)
 * ##### Highlight Common Kinks
