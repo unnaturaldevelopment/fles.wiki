@@ -17,12 +17,23 @@ This feature adds clickable links for each friend/follower/following category on
 ###### Screenshot
 ![fles-clickable-friend-links](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-clickable-friend-links.png)
 * ##### Highlight Common Kinks
-This feature highlights common kinks in *FetLife Red* when visiting a profile page.
+This feature highlights common kinks by default in *FetLife Red* when visiting a profile page.
 ###### To use 
 1. With the feature enabled, visit your own profile page to load the data into the processor.
 2. Once the data is processed, if you visit another user's profile page, any common kinks will be highlighted.
 ###### Screenshot
 ![fles-highlight_common_kinks](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_common_kinks.png)
+* ##### Change color of common kink highlight
+This feature enables you to modify the color of the highlight for common kinks
+####### To use
+1. Open FLES Settings by clicking on the gear icon in the top right corner
+2. Click on **Profile** within the index on the right
+3. Click on the color chooser box
+4. Select a color that you would like for the common kink highlight
+5. Close the color chooser box
+6. Refresh the profile page you're viewing, and any common kinks will be highlighted with the selected color
+####### Screenshot
+![fles-highlight_common_kinks_custom_color](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_common_kinks_custom_color.png)
 * ##### Show Mutual Followers
 This feature builds a separate list underneath the friends/followers/following categories labeled **Mutual Followers** indicating which followers you are also following. The reason I developed this feature is to indicate who would be interested in becoming friends based on our mutual interest in one another.
 ###### To use 
