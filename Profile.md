@@ -33,7 +33,7 @@ This feature enables you to modify the color of the highlight for common kinks
 5. Close the color chooser box
 6. Refresh the profile page you're viewing, and any common kinks will be highlighted with the selected color
 ###### Screenshot
-![fles-highlight_common_kinks_custom_color](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_common_kinks_custom_color.png)
+![fles-highlight_common_kinks_custom_color](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_common_kinks_custom_color.gif)
 * ##### Show Mutual Followers
 This feature builds a separate list underneath the friends/followers/following categories labeled **Mutual Followers** indicating which followers you are also following. The reason I developed this feature is to indicate who would be interested in becoming friends based on our mutual interest in one another.
 ###### To use 
