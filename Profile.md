@@ -30,3 +30,12 @@ This feature builds a separate list underneath the friends/followers/following c
 2. Once the data is processed, if you reload your profile page, the new category will appear.
 ###### Screenshot
 ![fles-highlight_mutual_followers](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_mutual_followers.png)
+* ##### Mention image owner in comment
+This feature adds a **Mention** link when viewing a picture to easily reply to an image owner in a comment.
+###### To use 
+1. With the feature enabled, visit any user's image
+2. Click on the link labeled **Mention** at the top of the Comments section
+3. The comment box will be populated with the user's screen name prepended with an '@'
+###### Screenshot
+![fles-picture_mention](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-picture_mention.png)
+	
