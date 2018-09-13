@@ -49,4 +49,12 @@ This feature adds a **Mention** link when viewing a picture to easily reply to a
 3. The comment box will be populated with the user's screen name prepended with an '@'
 ###### Screenshot
 ![fles-picture_mention](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-picture_mention.png)
+* ##### Collapse User Writings
+This feature collapses a user's writings so that all of the entries can be browsed by title on one page.
+###### To use 
+1. With the feature enabled, visit a user's writings page (or reload the writings page you're currently visiting)
+###### Screenshot
+![fles-collapse_writings](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-collapse_writings.gif)
+
+
 	
