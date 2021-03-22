@@ -2,26 +2,15 @@
 The settings in this group are designed to improve an aspect of group pages.
 
 #### Current Features
-* ##### Redirect to new discussions when visiting group
-This feature changes the link of a group to redirect to the *newest discussions* instead of *newest comments*
-###### To use
-1. With the feature enabled, reload the *Your Groups* page
-2. When a group link is clicked, you will be redirected to *newest discussions* instead of *newest comments* of that group.
-* ##### Change link for followed discussion to last comment
-This feature changes the link of a followed discussion on the *Your Groups* page to redirect to the last comment in that discussion.
-###### To use
-1. With the feature enabled, reload the *Your Groups* page
-2. When a discussion link is clicked, you will be redirected to the last comment in that discussion.
+
 * ##### Enable ability to toggle inline images in group discussion
 This feature adds two links to the right side of the page in a group discussion. The links are:
 * View images in original post
 * View images in thread
 ###### To use 
 1. Enable the feature, and visit a group discussion that contains images, either in the original post, or in the thread.
-2. If you want to see the images in the original post, click on the *View images in original post* link
-3. If you want to see the images in the discussion thread, click on the *View images in thread* link
-###### Screenshot
-![fles-toggle_inline_images](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-toggle_inline_images.png)
+2. If you want to see the images in the discussion thread, click on the *View images in thread* link
+
 * ##### Enable multi-reply in group discussion
 This feature adds the ability to reply to multiple users in a group comment, without having to copy and paste each user's name, and pre-pending with an '@'.
 ###### To use 
