@@ -31,21 +31,10 @@ This feature builds a separate list underneath the friends/followers/following c
 ###### To use
 1. With the feature enabled, visit your own profile page to load the data into the processor.
 2. Once the data is processed, if you reload your profile page, the new category will appear.
-###### Screenshot
-![fles-highlight_mutual_followers](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-highlight_mutual_followers.png)
-* ##### Mention image owner in comment
-This feature adds a **Mention** link when viewing a picture to easily reply to an image owner in a comment.
-###### To use 
-1. With the feature enabled, visit any user's image
-2. Click on the link labeled **Mention** at the top of the Comments section
-3. The comment box will be populated with the user's screen name prepended with an '@'
-###### Screenshot
-![fles-picture_mention](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-picture_mention.png)
-* ##### Collapse User Writings
-This feature collapses a user's writings so that all of the entries can be browsed by title on one page.
-###### To use 
-1. With the feature enabled, visit a user's writings page (or reload the writings page you're currently visiting)
-###### Screenshot
-![fles-collapse_writings](https://github.com/unnaturaldevelopment/fles/blob/master/docs/images/fles-collapse_writings.gif)
-
+* ##### Generate index of writings
+This feature generates an index of all a user's writings so that they can be explored without having to scroll
+###### To use
+1. With the feature enabled, visit a user's writings page to load the data into the processor.
+2. Reload the writings page and a new link will appear at the top labeled 'Writings Index'
+3. Click the link and an index of all the user's posts will replace the page content
 
