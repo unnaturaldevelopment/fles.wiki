@@ -17,11 +17,3 @@ FLES is a UserScript that can be added to the Tampermonkey (or like) browser ext
 * Enable ability to reply to the original poster in a group discussion
 * Enable ability to quote directly into the message box via copy
 * Enable automatic message box cursor placement for new message
-
-#### What is this wiki for?
-The intent of this wiki is to provide documentation on each feature as it's implemented in FLES, and the intended
-benefit of having the feature enabled.
-
-#### How is the wiki contents grouped?
-The wiki is grouped per type of feature, and as features evolve, and groups are added, the wiki will reflect those
-changes.
